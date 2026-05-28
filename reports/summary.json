@@ -1,0 +1,13 @@
+{
+  "R01_montant_invalide": 33,
+  "R02_doublons_id": 30,
+  "R03_null_amount": 0,
+  "R03_null_transaction_id": 0,
+  "R03_null_date": 0,
+  "R04_fraude_anormale": 0,
+  "R05_date_incoherente": 19,
+  "R06_outlier_montant": 827,
+  "total_lignes": 49483,
+  "total_alertes": 909,
+  "run_at": "2026-05-28T07:34:00.292373"
+}
